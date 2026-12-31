@@ -1,0 +1,4 @@
+cardinalobelisk.com, www.cardinalobelisk.com {
+	root * /srv
+	file_server
+}
