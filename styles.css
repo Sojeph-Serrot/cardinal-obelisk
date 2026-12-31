@@ -3,3 +3,5 @@
 .candle{display:none}.obelisk{height:110px;top:50%;width:30px;background:linear-gradient(90deg,#5e4a22 0 16%,#8a6d3b 16% 33%,#e8cf9a 33% 50%,#c9a86a 50% 67%,#7a5f2e 67% 84%,#4e3d1c 84% 100%)}
 .compass .n{top:7%;left:33%}.compass .e{right:2%;top:33%}.compass .s{bottom:7%;left:67%}.compass .w{left:2%;top:67%}
 .candle{display:block;width:4px;height:8px;top:16%}.flame{width:4px;height:7px;top:-8px;box-shadow:0 0 8px 2px #ffb34755}.wax{display:none}
+
+.compass::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(from -33deg,transparent 0 44deg,#c9a86a 44deg 46deg,transparent 46deg 134deg,#c9a86a 134deg 136deg,transparent 136deg 224deg,#c9a86a 224deg 226deg,transparent 226deg 314deg,#c9a86a 314deg 316deg,transparent 316deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 10px),#000 calc(100% - 9px));mask:radial-gradient(farthest-side,transparent calc(100% - 10px),#000 calc(100% - 9px))}
